@@ -49,6 +49,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700&text=spt&display=swap" rel="stylesheet">
 <style>
   :root{
     --yellow:#FFEC00;
@@ -208,6 +209,13 @@
   .foot-links{display:flex; flex-wrap:wrap; gap:4px 20px; font-size:15px; font-weight:800;}
   .foot-links a{display:inline-flex; align-items:center; min-height:44px;}
   .foot-bottom p{margin-top:8px;}
+  /* Logo Spoot jak w spotto-web/components/SpootLogo.tsx: „sp”, pomarańczowe koło + pierścień, „t” (Manrope 700) */
+  .spoot{display:inline-flex; align-items:center; gap:7px; min-height:44px; margin-top:4px; text-decoration:none;}
+  .spoot-logo{display:inline-flex; align-items:baseline; font:700 22px/1 Manrope,sans-serif; letter-spacing:-.02em;}
+  .spoot-logo i{position:relative; width:1.001em; height:.654em; margin:0 1px;}
+  .spoot-logo i::before,.spoot-logo i::after{content:""; position:absolute; top:0; width:.654em; height:.654em; border-radius:50%; box-sizing:border-box;}
+  .spoot-logo i::before{left:0; background:#ff751f;}
+  .spoot-logo i::after{left:.347em; border:.078em solid currentColor;}
 
   /* DOLNY PASEK */
   .thumb-nav{
@@ -496,6 +504,7 @@
       <a href="#rozdroze">Lokalizacja</a>
     </div>
     <p>© 2026 Bejbi — kawiarnia na rozdrożu<br>zaprojektowane z ♥ i bez nudy przez <a href="https://www.instagram.com/zawifi.strony/" target="_blank" rel="noopener">zawifi.strony</a></p>
+    <a class="spoot" href="https://spootme.pl/dla-restauracji" target="_blank" rel="noopener">opracowano ze <span class="spoot-logo" role="img" aria-label="Spoot"><span aria-hidden="true">sp</span><i aria-hidden="true"></i><span aria-hidden="true">t</span></span></a>
   </div>
 </footer>
 
