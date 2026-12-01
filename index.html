@@ -3,33 +3,68 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bejbi — kawiarnia na rozdrożu</title>
-<meta name="description" content="Bejbi — kawiarnia na rozdrożu. Kawa, matcha, autorskie napoje i wnętrze, które trzeba zobaczyć.">
+<title>Bejbi Na Rozdrożu — menu i ceny | kawiarnia, Warszawa</title>
+<meta name="description" content="Menu i ceny kawiarni Bejbi Na Rozdrożu: banana milk matcha, coconut cloud, Biscoff latte, matcha od Moshi Matcha i klasyki kawowe. Al. Wyzwolenia 3/5, Warszawa.">
 <meta name="theme-color" content="#FFEC00">
 <link rel="canonical" href="https://www.bejbinarozdrozu.pl/">
-<script type="application/ld+json">
+<script type="application/ld+json" id="ld">
 {
   "@context": "https://schema.org",
   "@type": "CafeOrCoffeeShop",
-  "name": "Bejbi",
-  "alternateName": "Bejbi na rozdrożu",
+  "name": "Bejbi Na Rozdrożu",
+  "alternateName": "Bejbi",
   "url": "https://www.bejbinarozdrozu.pl/",
   "image": "https://www.bejbinarozdrozu.pl/assets/glowne.jpg",
-  "hasMenu": "https://www.bejbinarozdrozu.pl/#menu",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Al. Wyzwolenia 3/5",
-    "postalCode": "00-572",
-    "addressLocality": "Warszawa",
-    "addressCountry": "PL"
-  },
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-    "opens": "09:30",
-    "closes": "18:00"
-  },
-  "sameAs": ["https://www.instagram.com/bejbi_na_rozdrozu/"]
+  "servesCuisine": "Kawa, matcha",
+  "address": {"@type": "PostalAddress", "streetAddress": "Al. Wyzwolenia 3/5", "postalCode": "00-572", "addressLocality": "Warszawa", "addressCountry": "PL"},
+  "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:30", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "10:30", "closes": "19:00"}],
+  "sameAs": ["https://www.instagram.com/bejbi_na_rozdrozu/", "https://spootme.pl/place/bejbi-na-rozdrozu/menu"],
+  "hasMenu": {"@type": "Menu", "name": "Menu Bejbi Na Rozdrożu", "url": "https://www.bejbinarozdrozu.pl/#menu", "hasMenuSection": [
+      {"@type": "MenuSection", "name": "Specjały", "hasMenuItem": [
+        {"@type": "MenuItem", "name": "Coconut Coffee Cloud", "description": "creamy espresso, coconut water, cold", "offers": {"@type": "Offer", "price": "28", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Coconut Matcha Cloud", "description": "creamy matcha, coconut water, cold", "offers": {"@type": "Offer", "price": "29", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Banana Milkespresso", "description": "smashed banana, milk, doppio, vanilla cream, cold / hot", "offers": {"@type": "Offer", "price": "28", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Banana Milkmatcha", "description": "banana pulp, milk, matcha, cream, cold / hot", "offers": {"@type": "Offer", "price": "28", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Ginger Rush", "description": "ginger beer, doppio, ginger cream, cold", "offers": {"@type": "Offer", "price": "28", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Marakuja Tonic Espresso", "description": "marakuja pulp, tonic, doppio, cold", "offers": {"@type": "Offer", "price": "26", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Strawberry Ice Latte", "description": "strawberry pulp, milk, doppio, vanilla cream, cold / hot", "offers": {"@type": "Offer", "price": "28", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Hochija Plum", "description": "hochija, milk, plum jam, whipped cream, cold / hot", "offers": {"@type": "Offer", "price": "28", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Mascarpone Americano", "description": "mascarpone cream, ice americano, cold", "offers": {"@type": "Offer", "price": "28", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Pumpkin Spicelatte", "description": "pumpkin syrup, spices, milk, whipped cream, hot", "offers": {"@type": "Offer", "price": "26", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Malinianka by Karol Staniak", "description": "maliny, miód, mleko, matcha, waniliowa śmietanka i kruszonka, cold", "offers": {"@type": "Offer", "price": "33", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Biscoff Latte", "description": "biscoff creamy, doppio, milk, biscoff crumbles & cookie, cold / hot", "offers": {"@type": "Offer", "price": "28", "priceCurrency": "PLN"}}
+      ]},
+      {"@type": "MenuSection", "name": "Klasyki", "hasMenuItem": [
+        {"@type": "MenuItem", "name": "Espresso", "description": "doppio 11 zł", "offers": {"@type": "Offer", "price": "8", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Lungo", "offers": {"@type": "Offer", "price": "13", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Przelew", "description": "hot / iced", "offers": {"@type": "Offer", "price": "15", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Cappuccino", "offers": {"@type": "Offer", "price": "16", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Americano", "description": "hot / iced", "offers": {"@type": "Offer", "price": "15", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Latte", "description": "hot / iced", "offers": {"@type": "Offer", "price": "17", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Flat white", "offers": {"@type": "Offer", "price": "17", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Kakao mocha", "offers": {"@type": "Offer", "price": "17", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Kakao", "offers": {"@type": "Offer", "price": "16", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Dirty coffee", "description": "Milkbok", "offers": {"@type": "Offer", "price": "20", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Tonic espresso", "description": "TH Tonic", "offers": {"@type": "Offer", "price": "22", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Orange espresso", "description": "Fresh J.", "offers": {"@type": "Offer", "price": "22", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Kombucha espresso", "offers": {"@type": "Offer", "price": "24", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Herbata", "description": "Rotea", "offers": {"@type": "Offer", "price": "18", "priceCurrency": "PLN"}}
+      ]},
+      {"@type": "MenuSection", "name": "Matcha", "hasMenuItem": [
+        {"@type": "MenuItem", "name": "Matcha", "description": "on water", "offers": {"@type": "Offer", "price": "20", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Matcha latte", "offers": {"@type": "Offer", "price": "25", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Matcha tonic", "description": "TH", "offers": {"@type": "Offer", "price": "28", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Matcha orange", "description": "Fresh J.", "offers": {"@type": "Offer", "price": "26", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Matcha kombucha", "offers": {"@type": "Offer", "price": "29", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Coconut water matcha", "offers": {"@type": "Offer", "price": "28", "priceCurrency": "PLN"}}
+      ]},
+      {"@type": "MenuSection", "name": "Reszta", "hasMenuItem": [
+        {"@type": "MenuItem", "name": "Kombucha", "offers": {"@type": "Offer", "price": "19", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Tonic Thomas", "offers": {"@type": "Offer", "price": "15", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Henry", "offers": {"@type": "Offer", "price": "19", "priceCurrency": "PLN"}},
+        {"@type": "MenuItem", "name": "Bombilla", "offers": {"@type": "Offer", "price": "20", "priceCurrency": "PLN"}}
+      ]}
+  ]}
 }
 </script>
 <meta property="og:type" content="website">
@@ -339,6 +374,7 @@
 
 <section class="menu" id="menu" data-tab="kawa">
   <div class="menu-inner">
+    <div class="eyebrow">Menu i ceny</div>
     <h2>Co nalejemy</h2>
     <p class="menu-intro">Na rozdrożu, ale zawsze w dobrą stronę.</p>
     <div class="tabs">
@@ -483,7 +519,8 @@
     <a class="btn btn-yellow" href="https://www.google.com/maps/search/?api=1&query=Al.%20Wyzwolenia%203%2F5%2C%2000-572%20Warszawa" target="_blank" rel="noopener">Otwórz w mapach</a>
   </div>
   <div class="hours">
-    <div><span>Codziennie</span><span>9:30 – 18:00</span></div>
+    <div><span>Pn – Pt</span><span>9:30 – 19:00</span></div>
+    <div><span>Sb – Nd</span><span>10:30 – 19:00</span></div>
     <div><span>Święta</span><span>sprawdź IG</span></div>
   </div>
 </section>
@@ -616,13 +653,24 @@
     nodes.forEach(n => n.remove()); // usunięte albo wyłączone w panelu
     panels.forEach(p => { tabsBox.querySelector(`[data-tab="${p.dataset.panel}"]`).remove(); p.remove(); });
     if (!tabsBox.querySelector('[aria-pressed="true"]')) tabsBox.querySelector('button').click();
+
+    // Dane dla Google (#ld): karta z cenami jak wyżej, żeby nie rozjechała się z tym, co widać
+    const ldEl = document.getElementById('ld'), ld = JSON.parse(ldEl.textContent);
+    ld.hasMenu.hasMenuSection = sections.map(s => ({ '@type': 'MenuSection', name: s.name, hasMenuItem: s.menu_items.map(i => ({
+      '@type': 'MenuItem', name: i.name,
+      ...(i.description && { description: i.description }),
+      ...(i.price != null && { offers: { '@type': 'Offer', price: String(+i.price), priceCurrency: 'PLN' } }),
+    })) }));
+    ldEl.textContent = JSON.stringify(ld);
   })().catch(() => {});
 
   // Status otwarcia. Godziny muszą się zgadzać z tabelą w sekcji #rozdroze.
   // ponytail: bierze czas z telefonu i nie zna świąt; strefa Warsaw, gdy zaczną wchodzić turyści z innej strefy
-  const d = new Date(), now = d.getHours() + d.getMinutes() / 60, open = now >= 9.5 && now < 18;
+  const opening = day => day === 0 || day === 6 ? [10.5, '10:30'] : [9.5, '9:30']; // sb–nd od 10:30, pn–pt od 9:30
+  const d = new Date(), now = d.getHours() + d.getMinutes() / 60, [from, fromTxt] = opening(d.getDay());
+  const open = now >= from && now < 19;
   const status = document.getElementById('status');
-  status.textContent = open ? 'Otwarte do 18:00' : now < 9.5 ? 'Otwieramy o 9:30' : 'Jutro od 9:30';
+  status.textContent = open ? 'Otwarte do 19:00' : now < from ? `Otwieramy o ${fromTxt}` : `Jutro od ${opening((d.getDay() + 1) % 7)[1]}`;
   status.classList.toggle('open', open);
   status.hidden = false;
 
